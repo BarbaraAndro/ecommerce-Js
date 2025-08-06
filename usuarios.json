@@ -1,0 +1,59 @@
+{ "usuarios": [
+    {
+    "usuario": "a",
+    "contrasenia": "a",
+    "nombre": "Jose Perez",
+    "mail": "joseperez91@gmail.com",
+    "direccion": "San Juan 343",
+    "telefono": "2995763562"
+    },
+    {
+    "usuario": "Paula45",
+    "contrasenia": "Pau96",
+    "nombre": "Paula Rodriguez",
+    "mail": "paular@hotmail.com",
+    "direccion": "Collon Cura 896",
+    "telefono": "2995875421"
+    },
+    {
+    "usuario": "GabiSoto",
+    "contrasenia": "Gasoto689",
+    "nombre": "Gabriela Paula Soto",
+    "mail": "gabrielasoto89@hotmail.com",
+    "direccion": "Perito Moreno 1265",
+    "telefono": "2996325891"
+    },
+    {
+    "usuario": "Pedrito65",
+    "contrasenia": "284Pedro",
+    "nombre": "Pedro Nahuel Lopez",
+    "mail": "pedronahuel@hotmail.com",
+    "direccion": "Antartida Argentina 2589",
+    "telefono": "2995872546"
+    },
+    {
+    "usuario": "Mariamoreno",
+    "contrasenia": "5468Maria",
+    "nombre": "Maria Angela Moreno",
+    "mail": "mariaangelamoreno@gmail.com",
+    "direccion": "Rio Negro 695",
+    "telefono": "2994856321"
+    },
+    {
+    "usuario": "Pame12",
+    "contrasenia": "654321",
+    "nombre": "Pamela Agostina Espejo",
+    "mail": "agosespejo96@gmail.com",
+    "direccion": "Leguizamon 649",
+    "telefono": "2994781469"
+    },
+    {
+    "usuario": "Angelica12",
+    "contrasenia": "1996angelica",
+    "nombre": "Angelica Pereira",
+    "mail": "angelica12@hotmail.com",
+    "direccion": "Roca 285",
+    "telefono": "2995658317"
+    }
+]
+}
